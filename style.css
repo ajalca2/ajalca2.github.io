@@ -9,7 +9,7 @@
 /* ══ DESIGN TOKENS ══════════════════════════════════════ */
 :root {
   --ink:           #1C1F2B;
-  --parchment:     #FBF9F6;   /* near-eggshell, definitively cream */
+  --parchment:     #FEFCF9;   /* near-eggshell, definitively cream */
   --bone:          #F4F1EC;
   --header-bg:     #D6E4F0;   /* slightly deeper FA pale blue */
   --rule:          #C8C2B0;
@@ -62,7 +62,7 @@ a { color: inherit; }
   position: sticky;
   top: 0;
   z-index: 200;
-  border-bottom: 2px solid var(--warm-gold);
+  border-bottom: 2px solid var(--garnet);
   transition: border-color var(--hdr-transition);
 }
 
@@ -402,7 +402,7 @@ a { color: inherit; }
   font-size: 0.63rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--warm-gold);
+  color: var(--garnet);
   margin-bottom: 0.4rem;
 }
 
@@ -552,7 +552,7 @@ a { color: inherit; }
 /* ══ FOOTER ══════════════════════════════════════════════ */
 #site-footer { background: var(--header-bg); }
 
-.footer-rule { height: 2px; background: var(--warm-gold); }
+.footer-rule { height: 2px; background: var(--garnet); }
 
 .footer-inner {
   max-width: var(--max-w);
