@@ -9,8 +9,9 @@
 /* ══ DESIGN TOKENS ══════════════════════════════════════ */
 :root {
   --ink:           #1C1F2B;
-  --parchment:     #F5F1E8;
-  --bone:          #EDE9DE;
+  --parchment:     #FBF9F6;   /* near-eggshell, definitively cream */
+  --bone:          #F4F1EC;
+  --header-bg:     #D6E4F0;   /* slightly deeper FA pale blue */
   --rule:          #C8C2B0;
   --midnight:      #1A2744;
   --midnight-mid:  #243660;
@@ -56,21 +57,17 @@ a { color: inherit; }
    Compact (scrolled): single row, title shrinks inline
 ════════════════════════════════════════════════════════ */
 #site-header {
-  background: var(--midnight);
-  color: var(--white);
+  background: var(--header-bg);
+  color: var(--midnight);
   position: sticky;
   top: 0;
   z-index: 200;
-  border-bottom: 1px solid var(--midnight-mid);
-  /* warm-gold bottom rule, visible in expanded state */
-  box-shadow: inset 0 -2px 0 0 var(--warm-gold);
-  transition: box-shadow var(--hdr-transition);
+  border-bottom: 2px solid var(--warm-gold);
+  transition: border-color var(--hdr-transition);
 }
 
-/* When compact, drop the gold rule (it's part of the nav line instead) */
 #site-header.is-compact {
-  box-shadow: none;
-  border-bottom-color: var(--warm-gold);
+  border-bottom-color: var(--rule);
 }
 
 .header-inner {
@@ -108,7 +105,7 @@ a { color: inherit; }
   font-size: 0.68rem;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--bone);
+  color: var(--midnight);
   text-decoration: none;
   padding: 0.6rem 0.9rem;
   border-bottom: 2px solid transparent;
@@ -118,11 +115,11 @@ a { color: inherit; }
   align-items: center;
 }
 
-.header-nav a:hover { color: var(--white); }
+.header-nav a:hover { color: var(--ink); }
 
 .header-nav a.active {
-  color: var(--white);
-  border-bottom-color: var(--pale-gold);
+  color: var(--midnight);
+  border-bottom-color: var(--midnight);
 }
 
 /* Compact: stretch nav links to full header height, underline active */
@@ -141,11 +138,10 @@ a { color: inherit; }
   font-family: var(--caslon);
   font-weight: 400;
   letter-spacing: 0.04em;
-  color: var(--white);
+  color: var(--midnight);
   text-decoration: none;
   display: block;
   line-height: 1.05;
-  /* Expanded: large two-line feel */
   font-size: clamp(1.6rem, 3.5vw, 2.6rem);
   transition: font-size var(--hdr-transition);
 }
@@ -154,7 +150,7 @@ a { color: inherit; }
   font-family: var(--plex-serif);
   font-size: 0.75rem;
   font-style: italic;
-  color: var(--pale-gold);
+  color: var(--muted);
   letter-spacing: 0.03em;
   margin-top: 0.25rem;
   display: block;
@@ -554,7 +550,7 @@ a { color: inherit; }
 }
 
 /* ══ FOOTER ══════════════════════════════════════════════ */
-#site-footer { background: var(--midnight); }
+#site-footer { background: var(--header-bg); }
 
 .footer-rule { height: 2px; background: var(--warm-gold); }
 
@@ -572,14 +568,14 @@ a { color: inherit; }
 .footer-name {
   font-family: var(--caslon);
   font-size: 1rem;
-  color: var(--white);
+  color: var(--midnight);
 }
 
 .footer-copy {
   font-family: var(--plex-mono);
   font-size: 0.6rem;
   letter-spacing: 0.08em;
-  color: #6a7e99;
+  color: var(--muted);
   margin-top: 0.12rem;
 }
 
@@ -589,7 +585,7 @@ a { color: inherit; }
   font-size: 0.6rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--pale-gold);
+  color: var(--midnight);
   text-decoration: none;
 }
-.footer-links a:hover { color: var(--white); }
+.footer-links a:hover { color: var(--ink); }
