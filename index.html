@@ -9,28 +9,20 @@
 </head>
 <body data-page="home">
 
-  <!-- ══ SITE HEADER — FA three-column: [nav-left | title | nav-right] ══ -->
   <header id="site-header">
     <div class="header-inner">
-
-      <!-- Left nav -->
       <ul class="header-nav header-nav-left" role="list">
-        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
         <li><a href="research.html">Research</a></li>
         <li><a href="writing.html">Writing</a></li>
       </ul>
-
-      <!-- Centered title (large expanded, shrinks on scroll) -->
       <div class="header-title-wrap">
         <a href="index.html" class="header-title">Aaron Jalca</a>
       </div>
-
-      <!-- Right nav -->
       <ul class="header-nav header-nav-right" role="list">
-        <li><a href="cv.html">C.V.</a></li>
+        <li><a class="soon" role="link" aria-disabled="true" aria-label="C.V. (coming soon)" tabindex="0">C.V.</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
-
     </div>
   </header>
 
@@ -52,24 +44,11 @@
           Background includes current work with business surveys at the Atlanta Fed's Economic Survey Research Center and previous work on service provider impact evaluations at the University of Notre Dame's Lab for Economic Opportunities. Presently interested in the subfields of contract theory, macro, labor, and political economy. Other interests include political theory, philosophy, theology, and journalism.
         </p>
         <p class="statement-text">
-          Researchers will find my publications and working papers under
+          Researchers will find my working papers and policy papers under
           <a href="research.html" style="color:var(--teal);border-bottom:1px solid transparent;text-decoration:none;transition:border-color .12s;" onmouseover="this.style.borderColor='var(--teal)'" onmouseout="this.style.borderColor='transparent'">Research</a>.
-          Essays and commentary appear under
+          Macroblog posts and columns appear under
           <a href="writing.html" style="color:var(--teal);border-bottom:1px solid transparent;text-decoration:none;transition:border-color .12s;" onmouseover="this.style.borderColor='var(--teal)'" onmouseout="this.style.borderColor='transparent'">Writing</a>.
-          A full curriculum vitae is on the
-          <a href="cv.html" style="color:var(--teal);border-bottom:1px solid transparent;text-decoration:none;transition:border-color .12s;" onmouseover="this.style.borderColor='var(--teal)'" onmouseout="this.style.borderColor='transparent'">C.V.</a>
-          page.
-        </p>
-
-        <!-- Section: Background -->
-        <div class="section-head">
-          <span class="section-head-title">Background</span>
-        </div>
-        <p class="credits-row">
-          <strong>[Your Name]</strong>
-          <span class="credits-role"> — [Title]</span><br />
-          [Department], [Institution]<br />
-          [City, State]
+          My C.V. is coming soon.
         </p>
 
         <!-- Section: Research Interests -->
@@ -77,10 +56,7 @@
           <span class="section-head-title">Research Interests</span>
         </div>
         <p class="credits-row">
-          [Field or topic A] &nbsp;·&nbsp;
-          [Field or topic B] &nbsp;·&nbsp;
-          [Field or topic C] &nbsp;·&nbsp;
-          [Field or topic D]
+          Macroeconomics &nbsp;·&nbsp; Price Setting &nbsp;·&nbsp; Macro Labor
         </p>
 
         <!-- Section: Education -->
@@ -88,12 +64,8 @@
           <span class="section-head-title">Education</span>
         </div>
         <p class="credits-row">
-          <strong>[Degree]</strong>
-          <span class="credits-role">, [University], [Year]</span><br />
-          <strong>[Degree]</strong>
-          <span class="credits-role">, [University], [Year]</span><br />
-          <strong>[Degree]</strong>
-          <span class="credits-role">, [College], [Year] — <em>summa cum laude</em></span>
+          <strong>B.A. in Economics (Honors) &amp; Political Science</strong>
+          <span class="credits-role">, University of Notre Dame, 2023 — <em>Cum Laude</em></span>
         </p>
 
       </div><!-- /home-left -->
@@ -123,6 +95,13 @@
           </div>
 
           <div class="contact-item">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">
+              <a href="https://www.linkedin.com/in/aaronjalca" target="_blank" rel="noopener">aaronjalca</a>
+            </span>
+          </div>
+
+          <div class="contact-item">
             <span class="contact-label">GitHub</span>
             <span class="contact-value">
               <a href="https://github.com/ajalca2" target="_blank" rel="noopener">ajalca2</a>
@@ -131,16 +110,7 @@
 
           <div class="contact-item">
             <span class="contact-label">Affiliation</span>
-            <span class="contact-value">[Department]<br />[Institution]</span>
-          </div>
-
-          <div class="contact-item">
-            <span class="contact-label">Mailing Address</span>
-            <span class="contact-value">
-              [Department]<br />
-              [Street]<br />
-              [City, State ZIP]
-            </span>
+            <span class="contact-value">Economic Survey Research Center<br />Federal Reserve Bank of Atlanta</span>
           </div>
 
         </div><!-- /contact-block -->
@@ -151,43 +121,17 @@
 
   <!-- ══ FOOTER ════════════════════════════════════════════ -->
   <footer id="site-footer">
-    <div class="footer-rule"></div>
     <div class="footer-inner">
-      <div>
-        <p class="footer-name">Aaron Jalca</p>
-        <p class="footer-copy">© 2025 Aaron Jalca · ajalca2.github.io</p>
-      </div>
+      <p class="footer-copy">© 2026 Aaron Jalca</p>
       <ul class="footer-links">
         <li><a href="research.html">Research</a></li>
         <li><a href="writing.html">Writing</a></li>
-        <li><a href="cv.html">C.V.</a></li>
+        <li><a class="soon" role="link" aria-disabled="true" aria-label="C.V. (coming soon)" tabindex="0">C.V.</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </div>
   </footer>
 
-  <!-- ══ SCROLL COMPACT HEADER ═════════════════════════════
-       Adds .is-compact to #site-header once user scrolls
-       past the expanded title height, matching FA behaviour.
-  ════════════════════════════════════════════════════════ -->
-  <script>
-    (function () {
-      const hdr = document.getElementById('site-header');
-      // Threshold: roughly the expanded padding above the title
-      const THRESHOLD = 60;
-
-      function update() {
-        if (window.scrollY > THRESHOLD) {
-          hdr.classList.add('is-compact');
-        } else {
-          hdr.classList.remove('is-compact');
-        }
-      }
-
-      window.addEventListener('scroll', update, { passive: true });
-      update(); // run once on load
-    })();
-  </script>
 
 </body>
 </html>
