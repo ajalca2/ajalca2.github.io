@@ -4,116 +4,89 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Research — Aaron Jalca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital@0;1&family=Jost:wght@400;500&family=Libre+Caslon+Text&display=swap" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body data-page="research">
+<body class="inside">
 
-  <header id="site-header">
-    <div class="header-inner">
-      <ul class="header-nav header-nav-left" role="list">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="research.html" class="active" aria-current="page">Research</a></li>
-        <li><a href="writing.html">Writing</a></li>
-      </ul>
-      <div class="header-title-wrap">
-        <a href="index.html" class="header-title">Aaron Jalca</a>
-      </div>
-      <ul class="header-nav header-nav-right" role="list">
-        <li><a class="soon" role="link" aria-disabled="true" aria-label="C.V. (coming soon)" tabindex="0">C.V.</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-  </header>
+  <nav class="top" aria-label="Main">
+    <a class="field" href="index.html">Home</a>
+    <a class="field" href="research.html" aria-current="page">Research</a>
+    <a class="field" href="writing.html">Writing</a>
+    <span class="field soon" role="link" aria-disabled="true" aria-label="C.V. (coming soon)" tabindex="0">C.V.</span>
+    <time id="published" datetime="2026-12-15" title="Last published">December 15, 2026</time>
+  </nav>
 
-  <main id="page-main">
+  <main>
+    <h1 class="page-title">Research</h1>
 
-    <div class="page-header">
-      <div>
-        <p class="page-kicker">Papers</p>
-        <h1 class="page-title">Research</h1>
-        <p class="page-dek">Working papers, policy papers, and works in progress.</p>
-      </div>
-    </div>
-
-    <section class="entry-section">
-    <h2 class="section-label">Working Papers</h2>
-    <ul class="entry-list">
-      <li class="entry">
-        <span class="entry-year">Feb. 2026</span>
-        <div>
-          <p class="entry-title"><a href="https://www.nber.org/papers/w34836" target="_blank" rel="noopener">Firm Data on AI</a></p>
-          <p class="entry-meta">NBER Working Paper 34836 · Revised Oct. 2026</p>
-          <p class="entry-abstract">with Ivan Yotzov, José María Barrero, Nicholas Bloom, Philip Bunn, Chanya Chawla, Steven J. Davis, Kevin Foster, Brent H. Meyer, Paul Mizen, Michael A. Navarrete, Samil Oh, Katia Garcia Loredo, Monique Reid, Pawel Smietanka, Gregory Thwaites, and Ben Zhe Wang.</p>
-          <div class="entry-actions">
-            <a href="https://www.nber.org/papers/w34836" class="btn btn-default" target="_blank" rel="noopener">NBER</a>
+    <section class="group">
+      <h2>Working Papers</h2>
+      <ol class="entries">
+        <li>
+          <div class="line">
+            <h3><a href="https://www.nber.org/papers/w34836" target="_blank" rel="noopener">Firm Data on AI</a></h3>
+            <span class="date">Feb. 2026</span>
           </div>
-        </div>
-      </li>
-      <li class="entry">
-        <span class="entry-year">Dec. 2024</span>
-        <div>
-          <p class="entry-title"><a href="https://www.nber.org/papers/w33234" target="_blank" rel="noopener">How Curvy is the Phillips Curve?</a></p>
-          <p class="entry-meta">NBER Working Paper 33234 · Revised Jul. 2026</p>
-          <p class="entry-abstract">with Philip Bunn, Lena Anayi, Emily Barnes, Nicholas Bloom, Paul Mizen, Gregory Thwaites, and Ivan Yotzov.</p>
-          <div class="entry-actions">
-            <a href="https://www.nber.org/papers/w33234" class="btn btn-default" target="_blank" rel="noopener">NBER</a>
+          <p class="src">NBER Working Paper 34836. Revised Oct. 2026.</p>
+          <p class="co">with Ivan Yotzov, José María Barrero, Nicholas Bloom, Philip Bunn, Chanya Chawla, Steven J. Davis, Kevin Foster, Brent H. Meyer, Paul Mizen, Michael A. Navarrete, Samil Oh, Katia Garcia Loredo, Monique Reid, Pawel Smietanka, Gregory Thwaites, and Ben Zhe Wang.</p>
+        </li>
+        <li>
+          <div class="line">
+            <h3><a href="https://www.nber.org/papers/w33234" target="_blank" rel="noopener">How Curvy is the Phillips Curve?</a></h3>
+            <span class="date">Dec. 2024</span>
           </div>
-        </div>
-      </li>
-    </ul>
+          <p class="src">NBER Working Paper 33234. Revised Jul. 2026.</p>
+          <p class="co">with Philip Bunn, Lena Anayi, Emily Barnes, Nicholas Bloom, Paul Mizen, Gregory Thwaites, and Ivan Yotzov.</p>
+        </li>
+      </ol>
     </section>
 
-    <section class="entry-section">
-    <h2 class="section-label">Policy Hub Papers</h2>
-    <ul class="entry-list">
-      <li class="entry">
-        <span class="entry-year">Aug. 2025</span>
-        <div>
-          <p class="entry-title"><a href="https://www.atlantafed.org/research-and-data/publications/policy-hub-papers/2025/08/21/04-will-tariffs-touch-off-inflationary-impulse-business-execs-think-so" target="_blank" rel="noopener">Will Tariffs Touch Off an Inflationary Impulse? Business Execs Think So.</a></p>
-          <p class="entry-meta">Federal Reserve Bank of Atlanta · Policy Hub Papers</p>
-          <p class="entry-abstract">with Brent H. Meyer, Michael Dwight Sparks, and David Wiczer.</p>
-          <div class="entry-actions">
-            <a href="https://www.atlantafed.org/research-and-data/publications/policy-hub-papers/2025/08/21/04-will-tariffs-touch-off-inflationary-impulse-business-execs-think-so" class="btn btn-default" target="_blank" rel="noopener">Atlanta Fed</a>
+    <section class="group">
+      <h2>Policy Hub Papers</h2>
+      <ol class="entries">
+        <li>
+          <div class="line">
+            <h3><a href="https://www.atlantafed.org/research-and-data/publications/policy-hub-papers/2025/08/21/04-will-tariffs-touch-off-inflationary-impulse-business-execs-think-so" target="_blank" rel="noopener">Will Tariffs Touch Off an Inflationary Impulse? Business Execs Think So.</a></h3>
+            <span class="date">Aug. 2025</span>
           </div>
-        </div>
-      </li>
-    </ul>
+          <p class="src">Federal Reserve Bank of Atlanta, Policy Hub Papers.</p>
+          <p class="co">with Brent H. Meyer, Michael Dwight Sparks, and David Wiczer.</p>
+        </li>
+      </ol>
     </section>
 
-    <section class="entry-section">
-    <h2 class="section-label">Works in Progress</h2>
-    <ul class="entry-list">
-      <li class="entry">
-        <span class="entry-year"></span>
-        <div>
-          <p class="entry-title">Impact of AI Adoption on Monetary Policy Transmission</p>
-          <p class="entry-abstract">with Michael A. Navarrete and Michael Dwight Sparks.</p>
-        </div>
-      </li>
-      <li class="entry">
-        <span class="entry-year"></span>
-        <div>
-          <p class="entry-title">CPI Alternative Housing Series and Consequences for Policy Rules</p>
-          <p class="entry-abstract">with Brent H. Meyer and Michael A. Navarrete.</p>
-        </div>
-      </li>
-    </ul>
+    <section class="group">
+      <h2>Works in Progress</h2>
+      <ol class="entries">
+        <li>
+          <div class="line">
+            <h3>Impact of AI Adoption on Monetary Policy Transmission</h3>
+          </div>
+          <p class="co">with Michael A. Navarrete and Michael Dwight Sparks.</p>
+        </li>
+        <li>
+          <div class="line">
+            <h3>CPI Alternative Housing Series and Consequences for Policy Rules</h3>
+          </div>
+          <p class="co">with Brent H. Meyer and Michael A. Navarrete.</p>
+        </li>
+      </ol>
     </section>
-
 
   </main>
 
-  <footer id="site-footer">
-    <div class="footer-inner">
-      <p class="footer-copy">© 2026 Aaron Jalca</p>
-      <ul class="footer-links">
-        <li><a href="research.html">Research</a></li>
-        <li><a href="writing.html">Writing</a></li>
-        <li><a class="soon" role="link" aria-disabled="true" aria-label="C.V. (coming soon)" tabindex="0">C.V.</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
+  <footer class="foot">
+    <address>
+      <a class="row" href="mailto:amjalca@gmail.com"><b>Email:</b><span>amjalca@gmail.com</span></a>
+      <a class="row" href="https://www.linkedin.com/in/aaronjalca" target="_blank" rel="noopener"><b>LinkedIn:</b><span>aaronjalca</span></a>
+      <a class="row" href="https://github.com/ajalca2" target="_blank" rel="noopener"><b>GitHub:</b><span>ajalca2</span></a>
+    </address>
+    <p class="place">Atlanta</p>
   </footer>
 
+  <script src="published.js"></script>
 </body>
 </html>
