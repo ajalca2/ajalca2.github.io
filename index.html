@@ -4,134 +4,44 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aaron Jalca</title>
-  <meta name="description" content="Academic, professional, and personal website of Aaron Jalca." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital@0;1&family=Jost:wght@400;500&family=Libre+Caslon+Text&display=swap" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body data-page="home">
+<body class="home">
 
-  <header id="site-header">
-    <div class="header-inner">
-      <ul class="header-nav header-nav-left" role="list">
-        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="writing.html">Writing</a></li>
-      </ul>
-      <div class="header-title-wrap">
-        <a href="index.html" class="header-title">Aaron Jalca</a>
-      </div>
-      <ul class="header-nav header-nav-right" role="list">
-        <li><a class="soon" role="link" aria-disabled="true" aria-label="C.V. (coming soon)" tabindex="0">C.V.</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
+  <nav class="top" aria-label="Main">
+    <a class="field" href="research.html">Research</a>
+    <a class="field" href="writing.html">Writing</a>
+    <span class="field soon" role="link" aria-disabled="true" aria-label="C.V. (coming soon)" tabindex="0">C.V.</span>
+    <time id="published" datetime="2026-12-15" title="Last published">December 15, 2026</time>
+  </nav>
+
+  <header class="title">
+    <h1>Aaron Jalca</h1>
+    <p class="typed">Research Analyst</p>
+    <p class="small">at the</p>
+    <p class="org">Economic Survey Research Center<br />Federal Reserve Bank of Atlanta</p>
+    <p class="small">on</p>
+    <p class="typed">Macroeconomics, Price Setting, and Macro Labor</p>
   </header>
 
-  <!-- ══ MAIN ══════════════════════════════════════════════ -->
-  <main id="page-main">
-
-    <!-- Two-column layout: bio left, contact right -->
-    <div class="home-body">
-
-      <!-- ── Left column ── -->
-      <div class="home-left">
-
-        <!-- Section: Statement -->
-        <div class="section-head">
-          <span class="section-head-title">Statement</span>
-        </div>
-        <p class="statement-text drop-cap">
-          Research analyst applying to economic Ph.D. programs. Recent projects cover AI effects on labor and productivity, trade policy, and measuring the nonlinearity of the Phillips Curve. These can be found under my profile on the Atlanta Fed's website.
-          Background includes current work with business surveys at the Atlanta Fed's Economic Survey Research Center and previous work on service provider impact evaluations at the University of Notre Dame's Lab for Economic Opportunities. Presently interested in the subfields of contract theory, macro, labor, and political economy. Other interests include political theory, philosophy, theology, and journalism.
-        </p>
-        <p class="statement-text">
-          Researchers will find my working papers and policy papers under
-          <a href="research.html" style="color:var(--teal);border-bottom:1px solid transparent;text-decoration:none;transition:border-color .12s;" onmouseover="this.style.borderColor='var(--teal)'" onmouseout="this.style.borderColor='transparent'">Research</a>.
-          Macroblog posts and columns appear under
-          <a href="writing.html" style="color:var(--teal);border-bottom:1px solid transparent;text-decoration:none;transition:border-color .12s;" onmouseover="this.style.borderColor='var(--teal)'" onmouseout="this.style.borderColor='transparent'">Writing</a>.
-          My C.V. is coming soon.
-        </p>
-
-        <!-- Section: Research Interests -->
-        <div class="section-head">
-          <span class="section-head-title">Research Interests</span>
-        </div>
-        <p class="credits-row">
-          Macroeconomics &nbsp;·&nbsp; Price Setting &nbsp;·&nbsp; Macro Labor
-        </p>
-
-        <!-- Section: Education -->
-        <div class="section-head">
-          <span class="section-head-title">Education</span>
-        </div>
-        <p class="credits-row">
-          <strong>B.A. in Economics (Honors) &amp; Political Science</strong>
-          <span class="credits-role">, University of Notre Dame, 2023 — <em>Cum Laude</em></span>
-        </p>
-
-      </div><!-- /home-left -->
-
-      <!-- ── Right column: portrait + contact ── -->
-      <div class="home-right">
-
-        <!-- Portrait -->
-        <img
-          src="photo.jpg"
-          alt="Portrait of Aaron Jalca"
-          class="home-portrait"
-          onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
-        />
-        <div class="portrait-placeholder" style="display:none;">[Photo]</div>
-        <span class="portrait-caption">Aaron Jalca</span>
-
-        <!-- Contact block -->
-        <div class="contact-block" style="margin-top:1.25rem;">
-          <p class="contact-block-title">Contact</p>
-
-          <div class="contact-item">
-            <span class="contact-label">Email</span>
-            <span class="contact-value">
-              <a href="mailto:amjalca@gmail.com">amjalca@gmail.com</a>
-            </span>
-          </div>
-
-          <div class="contact-item">
-            <span class="contact-label">LinkedIn</span>
-            <span class="contact-value">
-              <a href="https://www.linkedin.com/in/aaronjalca" target="_blank" rel="noopener">aaronjalca</a>
-            </span>
-          </div>
-
-          <div class="contact-item">
-            <span class="contact-label">GitHub</span>
-            <span class="contact-value">
-              <a href="https://github.com/ajalca2" target="_blank" rel="noopener">ajalca2</a>
-            </span>
-          </div>
-
-          <div class="contact-item">
-            <span class="contact-label">Affiliation</span>
-            <span class="contact-value">Economic Survey Research Center<br />Federal Reserve Bank of Atlanta</span>
-          </div>
-
-        </div><!-- /contact-block -->
-      </div><!-- /home-right -->
-
-    </div><!-- /home-body -->
-  </main>
-
-  <!-- ══ FOOTER ════════════════════════════════════════════ -->
-  <footer id="site-footer">
-    <div class="footer-inner">
-      <p class="footer-copy">© 2026 Aaron Jalca</p>
-      <ul class="footer-links">
-        <li><a href="research.html">Research</a></li>
-        <li><a href="writing.html">Writing</a></li>
-        <li><a class="soon" role="link" aria-disabled="true" aria-label="C.V. (coming soon)" tabindex="0">C.V.</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
+  <footer class="foot">
+    <address>
+      <a class="row" href="mailto:amjalca@gmail.com"><b>Email:</b><span>amjalca@gmail.com</span></a>
+      <a class="row" href="https://www.linkedin.com/in/aaronjalca" target="_blank" rel="noopener"><b>LinkedIn:</b><span>aaronjalca</span></a>
+      <a class="row" href="https://github.com/ajalca2" target="_blank" rel="noopener"><b>GitHub:</b><span>ajalca2</span></a>
+    </address>
+    <p class="place">Atlanta</p>
   </footer>
 
+  <main class="statement">
+    <p>Research analyst applying to economic Ph.D. programs. Recent projects cover AI effects on labor and productivity, trade policy, and measuring the nonlinearity of the Phillips Curve. These can be found under my profile on the Atlanta Fed's website.</p>
+    <p>Background includes current work with business surveys at the Atlanta Fed's Economic Survey Research Center and previous work on service provider impact evaluations at the University of Notre Dame's Lab for Economic Opportunities. Presently interested in the subfields of contract theory, macro, labor, and political economy. Other interests include political theory, philosophy, theology, and journalism.</p>
+    <p>B.A. in Economics (Honors) and Political Science, University of Notre Dame, 2023, <i>Cum Laude.</i></p>
+  </main>
 
+  <script src="published.js"></script>
 </body>
 </html>
